@@ -1,0 +1,7 @@
+order_id,order_date,customer_name,city,product,category,quantity,price,payment_method,status
+1,2026-06-05,Rahul Sharma,Hyderabad,Laptop,Electronics,1,52000,UPI,Delivered
+2,2026-06-12,Priya Das,Bhubaneswar,T-Shirt,Clothing,3,799,Credit Card,Delivered
+3,2026-06-18,Amit Verma,Mumbai,Smartphone,Electronics,1,24000,Debit Card,Delivered
+4,2026-07-02,Sneha Reddy,Hyderabad,Mixer Grinder,Home,1,3500,UPI,Cancelled
+5,2026-07-09,Karan Joshi,Pune,Running Shoes,Sports,2,2800,Net Banking,Delivered
+6,2026-07-15,Neha Patel,Ahmedabad,Python Basics,Books,4,450,UPI,Delivered
